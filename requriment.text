@@ -1,6 +1,0 @@
-numpy
-pandas
-scikit-learn==1.7.0
-matplotlib
-streamlit
-joblib
