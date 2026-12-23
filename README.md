@@ -15,7 +15,7 @@ A machine learning prototype that classifies regions of **simulated lunar terrai
 |---|---|---|
 | Safe | Green | No limit below is exceeded |
 | Potentially hazardous | Yellow | Slope > 10°, roughness > 0.05 m or step > 0.10 m |
-| Unsuitable | Red | Slope > 15°, roughness > 0.12 m or step > 0.20 m |
+| Unsuitable | Red | Slope > 20°, roughness > 0.12 m or step > 0.25 m |
 
 ## How it works
 Height map → feature extraction (slope, roughness, maximum step, relief) → Random Forest → coloured map and route
