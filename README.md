@@ -44,7 +44,4 @@ streamlit run app.py
 - Boulders and craters are not detected as separate objects.
 - The route is for demonstration and does not model the rover's size, turning or power.
 
-## Future work
-- Test on completely unseen maps
-- Use real lunar elevation data
-- Detect rocks and craters from images
+
